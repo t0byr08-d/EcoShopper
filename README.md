@@ -3,7 +3,7 @@ VI group project for EcoShopper website
 
 ## Documentation Below
 ## 1. Description of Project (Website)
-- Functional Shopping website 
+- Functional Shopping website for clothes which includes products (clothing), Basket for purchase, order history of purchased products in fashion of being eco friendly for materials as a fundraiser for charity
 
 
 
@@ -14,14 +14,18 @@ VI group project for EcoShopper website
 
 ## 3. Main Features
 - Shopping basket
-- Shopping catalogue
+- Payment Methods
+- Database - product grid - Shopping catalogue
+- Order History
+  
 
 
 
 ## 4. Technical Requirements
 - Programming Language - Python
 - Version control: GitHub
-- Development environment: Google Colab/
+- Development environment: Google Colab/Code editors e.g visual code studio
+- Web Browser
 
 
 
@@ -30,12 +34,13 @@ VI group project for EcoShopper website
 - download or duplicate GitHub repository
 - Open folder for project
 - Install any libraries which are required: e.g "pip install -r req.txt"
+- Run web application
 
 
 
 ## 6. Running the Application
 - If using Streamlit - run cmd: "streamlit run app.py"
-
+- Using Streamlit as hosting
 
 
 ## 7. How to Use the Application
