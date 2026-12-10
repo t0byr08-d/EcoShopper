@@ -3,17 +3,18 @@ VI group project for EcoShopper website
 
 ## Documentation Below
 ## 1. Description of Project (Website)
--
+- Functional Shopping website 
 
 
 
 ## 2. Purpose of Project (Website)
--
+- Supply user with shopping experience
 
 
 
 ## 3. Main Features
--
+- Shopping basket
+- Shopping catalogue
 
 
 
