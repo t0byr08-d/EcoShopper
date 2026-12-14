@@ -1,0 +1,448 @@
+* {
+    box-sizing: border-box;
+    font-family: Bahnschrift, Arial, sans-serif;
+}
+body {
+    margin: 0;
+    background-color: #ffffff;
+    color: green;
+}
+.website {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+
+    padding: 22px 5%;
+    background-color: white;
+    border-bottom: 2px solid black;
+    color: black;
+    font-family: "Bahnschrift", "Consolas", sans-serif;
+}
+.header.title {
+    justify-self: right;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #005301;
+    text-decoration: none;
+
+    width: 30%;
+    height: 30%;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    width: 30%;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    gap: 10px 30px;
+}
+.navigation a {
+    text-decoration: none;
+    color: green;
+    font-size: 20px;
+}
+.navigation a:hover {
+    color: yellowgreen;
+}
+
+.footer {
+    position: relative;
+    bottom: 0;
+    background-color: black;
+    padding: 25px 5%;
+    text-align: center;
+    color: #ffffff;
+    font-family: Consolas, Arial, sans-serif;
+    font-size: 16px;
+}
+
+.page-content {
+    width: 80%;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 10px 10px;
+    flex: 1;
+}
+
+.page-content h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.page-description {
+    color: #292929;
+}
+.rounded {
+    border: 2px solid #003200;
+    border-radius: 20px;
+    corner-shape: round;
+}
+.center-bar {
+    text-align: center;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+}
+.product-card {
+    background-color: white;
+    overflow: visible;
+    height: auto;
+    flex-direction: column;
+    display: flex;
+    padding-bottom: 20%;
+}
+.product-card:hover {
+    transform: translateY(-4px);
+}
+.product-image {
+    height: 70%;
+    width: 100%;
+    object-fit: contain;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1rem;
+    display: block;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+.product-price {
+    text-align: center;
+    align-content: center;
+    padding: 10px;
+    text-fit: shrink;
+}
+.clickable-button {
+    cursor: pointer;
+    border: none;
+    color: green;
+    display: inline-flex;
+    background-color: white;
+    text-fit: shrink;
+    font-family: "Bahnschrift", Consolas, sans-serif;
+    font-weight: bold;
+    flex: auto;
+}
+.clickable-button:hover {
+    color: yellowgreen;
+}
+
+/* Basket stuff */
+
+.basket {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+/*    margin-top: 30px; */
+}
+
+.basket-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-radius: 14px;
+    padding: 10px;
+}
+
+.basket-image {
+    width: 110px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.basket-info {
+    flex: 1;
+}
+
+.basket-info h2 {
+    font-size: 18px;
+}
+
+.basket-info p {
+    color: #292929;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.quantity-controls button {
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    cursor: pointer;
+}
+
+.basket-item-actions {
+    text-align: right;
+    padding: 20px;
+}
+
+.basket-total {
+    text-align: right;
+    padding: 20px;
+    justify-content: right;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.aligned-right {
+    text-align: right;
+    justify-content: right;
+    display: inline-block;
+}
+
+/* Checkout stuff */
+.delivery-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.delivery-option {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    block-size: 80%;
+    margin: 10px;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.delivery-option span {
+    font-weight: bold;
+}
+
+.delivery-option.true {
+    border-color: yellowgreen;
+    background-color: #082c00;
+    color: white;
+}
+.checkout {
+    padding: 20px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.checkout p {
+    color: green;
+    font-size: 14px;
+}
+.checkout input {
+    width: 100%;
+    padding: 20px;
+    border: 2px solid;
+    border-radius: 10px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+.checkout input:focus {
+    outline: none;
+    border: 3px solid green;
+}
+.place-order-button {
+    color: green;
+    padding: 15px 25px;
+    font-size: 18px;
+    margin: 10px;
+    cursor: pointer;
+
+    border: 2px solid green;
+    corner-shape: round;
+    border-radius: 10px;
+    background-color: #d0ffd0;
+    font-family: "Bahnschrift", Consolas, sans-serif;
+    font-weight: bold;
+}
+.place-order-button:disabled {
+    color: dimgrey;
+    cursor: not-allowed;
+    background-color: lightgrey;
+    border: 2px solid dimgrey;
+}
+.checkout-error {
+    color: indianred;
+    margin: 20px;
+}
+
+.receipt {
+    background-color: white;
+    border: 2px solid dimgrey;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    max-width: 650px;
+}
+
+.date {
+    color: cadetblue;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.receipt hr {
+    border: none;
+    border-top: 1px solid;
+    margin: 20px 0;
+}
+
+.receipt-products {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.receipt-product {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.receipt-details p {
+    margin: 8px 0;
+    justify-content: space-between;
+    color: #474747;
+}
+
+.receipt-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+.status {
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    display: inline-flex;
+    flex: auto;
+}
+
+.in-prog {
+    color: orange;
+}
+
+.complete {
+    color: darkgreen;
+}
+
+.cancelled {
+    color: midnightblue;
+}
+
+.receipt-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    justify-content: flex-end;
+}
+
+.complete-button, .cancel-button, .confirm-cancel-button, .back-button {
+    border: 2px solid darkgreen;
+    border-radius: 10px;
+    font-weight: bold;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.complete-button {
+    background-color: white;
+    color: green;
+}
+
+.cancel-button {
+    background-color: white;
+    color: indianred;
+}
+
+.confirmation-panel {
+    background-color: white;
+    border: 2px solid darkgreen;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.confirmation-panel h3 {
+    margin-bottom: 10px;
+}
+
+.confirmation-actions {
+    display: flex;
+    margin-top: 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-evenly;
+}
+.confirmation-overlay {
+    position: fixed;
+    z-index: 200;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    inset: 0;
+}
+
+.confirmation-panel {
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+@media (max-width: 650px) {
+    .header {
+        flex-direction: column;
+        align-content: center;
+        gap: 20px;
+    }
+
+    .navigation {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .logo {
+        width: 40%;
+        height: 40%;
+        display: block;
+        margin: auto;
+    }
+
+    h1 {
+        margin-top: 0;
+    }
+}
+
