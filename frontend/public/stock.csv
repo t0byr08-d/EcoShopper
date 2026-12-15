@@ -1,0 +1,7 @@
+ProductID,Name,Price,Description,ImageURL
+1,Boots,19.37,"Stylish boots made of a faux leather compound, comes in sizes 5-9",/src/assets/boots.png
+2,Coat,25.98,"Thick faux fur winter coat with a faux leather hood, comes in sizes S, M, L, and XL.",/src/assets/furcoat.png
+3,Scarf,22.56,A long scarf made with a fake wool compound,/src/assets/scarf.png
+4,Jeans,18.88,"A pair of jeans made using reclaimed denim to reduce environmental impact, comes in sizes S, M, L and XL.",/src/assets/jeans.png
+5,Beanie,12.45,A trendy beanie made using a linen blend,/src/assets/beanie.png
+6,Trainers,15.02,Trainers made using cruelty-free glue not containing animal products,/src/assets/trainers.png
