@@ -1,14 +1,14 @@
 To run this you will need
 - Node.js (and npm)
-- Python
 
-1. Download the website project
-2. Open the project in an IDE of your choice (IntelliJ or Visual Studio Code is what I used making this.)
-3. Open a terminal
-4. cd into frontend (`cd frontend`)
-5. Run `npm install`
-6. Run `npm run dev`
-7. Open the local address (usually http://localhost:5173)
+1. If Node.js is not installed already, install from the Node.js website (post installation you can check its installed properly with the command 'node --version' in terminal
+2. Download the website project
+3. Open the project in an IDE of your choice (IntelliJ or Visual Studio Code is what I used making this.)
+4. Open a terminal
+5. cd into frontend (`cd frontend`)
+6. Run `npm install`
+7. Run `npm run dev`
+8. Open the local address (usually http://localhost:5173)
 
 The data used is exemplar and just there to show how different things will appear in the catalogue, and orders are saved in localstorage.
 
