@@ -6,7 +6,7 @@ function Header() {
         <header className ="header">
             <Link to="/" className="logo">
                 <img
-                    src="/images/ecoshopper_logo.png"
+                    src="/assets/ecoshopper_logo.png"
                     alt="EcoShopper"
                     className={"logo"}
                 />
