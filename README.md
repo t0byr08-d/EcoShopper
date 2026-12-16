@@ -75,7 +75,7 @@ VI group project for EcoShopper website
 - icons.svg
 - stock.csv
 
--src - folder
+- src - folder
 - assets
 - components
 - pages
@@ -95,24 +95,24 @@ VI group project for EcoShopper website
 - assets - folder - contains image assets for products
 
 ## 9. Deployment
-- Website to be hosted Hosted on vercel
-- Link to deployed site: "[https://](https://ecoshopper-gilt.vercel.app/)"
+- Website to be hosted Hosted on Vercel due to csv files not being on streamlit
+- Link to deployed site: "[https://ecoshopper-gilt.vercel.app/](https://ecoshopper-gilt.vercel.app/)"
 
 
 
 ## 10. Limitations
-- 
+- Time - smooth things out and possibly add more and detailed features (e.g: Account Logins) and more products
 
 
 
 ## 11. Future Improvements
--
+- Possibility to add user accounts for the website witch stores their data and purchase history to them
 
 
 
 ## 12. Maintenance
 - Update any python libraries if needed but should keep them up to date
-- Fix any reported errors found
+- Fix any reported errors found by testers
 - Always commit application updates via GitHub
 - Fix/Test New features before full deployment
 
