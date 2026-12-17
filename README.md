@@ -14,7 +14,7 @@ VI group project for EcoShopper website
 - Mental & Physical health support 
 - Animal sanctuary  
 - shopping site that uses animal friendly materials such as fake leather.
-- We decided that the real-world problem that we want to create a software piece on is animal care. We believe that a lot of animals are hurt, traumatised and killed just for things like food and clothes. To try put a stop to this, we are making a shopping company website that uses only cruelty free materials and methods. Such as faux fur and fake leather. A lot of glue that is used in clothes is actually made from boiled connective animals’ tissue such a bone to extract college. We use plant-based alternatives instead. 
+- real-world problem that we want to create a software piece on is animal care. We believe that a lot of animals are hurt, traumatised and killed just for things like food and clothes. To try put a stop to this, we are making a shopping company website that uses only cruelty free materials and methods. Such as faux fur and fake leather. A lot of glue that is used in clothes is actually made from boiled connective animals’ tissue such a bone to extract college. We use plant-based alternatives instead. 
 
  
 
