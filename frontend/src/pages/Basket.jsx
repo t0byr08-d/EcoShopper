@@ -70,7 +70,7 @@ function Basket({basket, setNewBasket, placeOrder}) {
                         </div>
                     ))}
                     <div className={"rounded center-bar"}>
-                        <h4>Total: £{total}</h4>
+                        <h4>Total: £{(total).toFixed(2)}</h4>
                     </div>
                 </div>
             )}

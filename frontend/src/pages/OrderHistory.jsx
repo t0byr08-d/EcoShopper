@@ -1,15 +1,19 @@
 import React from "react";
 
 function OrderHistory({orders, setOrders}) {
+    // Filters down the "orders" list to only those with the "status" key equal to "In Progress"
     const currentOrders = orders.filter(
         order => order.status === "In Progress"
     );
+    // Filters down the "orders" list to any entry other than those where the "status" key = "In Progress"
     const prevOrders = orders.filter(
         order => order.status !== "In Progress"
     )
+    // Searched the previous orders list and sets the order with the appropriate id field to have the new status parsed.
     function  updateStatus(id, newStatus) {
         setOrders(prevOrders => prevOrders.map(order => order.id === id ? {...order, status: newStatus} : order))
     }
+    // Completely empties the order history list under the pretense that the user confirms with the prompt that appears.
     function clearOrderHistory() {
         const confirmation = window.confirm(
             "Would you like to delete all order history?"
@@ -19,11 +23,13 @@ function OrderHistory({orders, setOrders}) {
         }
     }
     const [cancellingId, setCancellingId] = React.useState(null);
+    // Updates the status of the order with the given id to "Order Cancelled"
     function confirmOrderCancel() {
         updateStatus(cancellingId, "Order Cancelled");
         setCancellingId(null);
     }
 
+    // Returns a strip of HTML that serves as a 'receipt' by using the entered order table. "children" allows the order status buttons to be attached beneath this.
     function Receipt({order, children}) {
         return (
             <div className={"receipt"}>
@@ -61,6 +67,7 @@ function OrderHistory({orders, setOrders}) {
         )
     }
 
+    // Returns the main page content, in which a Receipt strip/block is made for every member of the current orders list and the previous orders list by first checking to see if there are descendants of the list, and then mapping
     return (
         <main className="page-content">
             <section className={"center-bar"}>

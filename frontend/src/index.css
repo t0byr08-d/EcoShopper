@@ -52,6 +52,7 @@ body {
     text-decoration: none;
     color: green;
     font-size: 20px;
+    transition: color 0.2s ease;
 }
 .navigation a:hover {
     color: yellowgreen;
@@ -105,9 +106,10 @@ body {
     flex-direction: column;
     display: flex;
     padding-bottom: 20%;
+    transition: transform 0.2s ease-in;
 }
 .product-card:hover {
-    transform: translateY(-4px);
+    transform: translateY(-5px);
 }
 .product-image {
     height: 70%;
@@ -136,6 +138,7 @@ body {
     font-family: "Bahnschrift", Consolas, sans-serif;
     font-weight: bold;
     flex: auto;
+    transition: color 0.2s ease;
 }
 .clickable-button:hover {
     color: yellowgreen;
